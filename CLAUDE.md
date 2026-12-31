@@ -1,8 +1,8 @@
 # Henosis Insights — Project Brief for Claude Code
 
 > **Henosis Insights**: privacy-first, cross-platform telemetry for SDK vendors. See every integration of your SDK, per customer, on every platform, without collecting anything about end users.
-> Product line of **Henosis** (`github.com/devstrike/henosis`). Owner: Devstrike Digital Limited.
-> Client libraries: Apache-2.0, public repo `github.com/devstrike/henosis-insights`. Ingest and dashboard: private repo `github.com/devstrike/henosis-insights-cloud`.
+> Product line of **Henosis** (`github.com/Devstrike-DigTech/henosis`). Owner: Devstrike Digital Limited.
+> Client libraries: Apache-2.0, public repo `github.com/Devstrike-DigTech/henosis-insights`. Ingest and dashboard: private repo `github.com/Devstrike-DigTech/henosis-insights-cloud`.
 
 Put this file at the root of **both** repos as `CLAUDE.md`. It is the source of truth for scope. If a request conflicts with this file, stop and ask.
 

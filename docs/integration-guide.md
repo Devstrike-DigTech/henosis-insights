@@ -16,7 +16,9 @@ Before you start, read [`privacy/DATA.md`](../privacy/DATA.md): it lists everyth
 
 ## 0. Before any code
 
-1. Sign in to the dashboard with your work email (you get a sign-in link by email).
+1. Sign in to the dashboard at [app.insights.henosis.dev](https://app.insights.henosis.dev) with
+   your work email. There is no password: you get a sign-in link by email, and the first link
+   creates your account.
 2. Create a project for your SDK. It opens on **Setup**, which walks you through the rest and turns
    green when the first event arrives.
 3. Create a **write key**: `hi_test_…` for development, `hi_live_…` for releases. It is shown once;
